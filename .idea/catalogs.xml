@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectCatalogManager">
+    <catalog-entry uri="https://checkstyle.org/dtds/configuration_1_3.dtd"
+                   file="$PROJECT_DIR$/checkstyle-dtd/configuration_1_3.dtd"/>
+  </component>
+</project>
